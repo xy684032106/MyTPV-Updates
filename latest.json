@@ -1,9 +1,9 @@
 {
   "version": "1.8.50",
-  "build": 106,
-  "file": "https://github.com/xy684032106/MyTPV-Updates/releases/download/v1.8.50/MyTPV-1.8.50-build106-upgrade.zip",
-  "size": 4880584,
-  "sha256": "ec556864dd21c9d8d9d00a4565ff71e356f5a45ccebc528a5e7ce2b4abb4e26c",
-  "notes": "build106：关于页微信二维码刷新缓存并保留邮箱；检查更新链路继续静默隐藏控制台窗口。",
+  "build": 107,
+  "file": "https://github.com/xy684032106/MyTPV-Updates/releases/download/v1.8.50/MyTPV-1.8.50-build107-upgrade.zip",
+  "size": 4880745,
+  "sha256": "57d5192808039bdc0eec4babd40e2ea8c62dedd38d41ab20db640bb9ce6ebec0",
+  "notes": "build107：自更新回滚分支加固。备份失败、包结构不完整等中止路径现在会把旧版重新拉起，不再留下店里程序是关着的情况；启动瞬间抛异常也纳入回滚；三条回滚分支已做故障注入实测。",
   "released_at": "2026-12-31"
 }
