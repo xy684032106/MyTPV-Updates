@@ -1,9 +1,9 @@
 {
   "version": "1.8.50",
-  "build": 105,
-  "file": "https://github.com/xy684032106/MyTPV-Updates/releases/download/v1.8.50/MyTPV-1.8.50-build105-upgrade.zip",
-  "size": 4358576,
-  "sha256": "ca96b9d78f3d39fce01f27191aed380a6ba858044d1da3bbfdd89023ffcafd9d",
-  "notes": "build105：设置→关于补微信二维码与邮箱；检查更新相关子进程隐藏控制台窗口，减少黑窗闪烁。",
+  "build": 106,
+  "file": "https://github.com/xy684032106/MyTPV-Updates/releases/download/v1.8.50/MyTPV-1.8.50-build106-upgrade.zip",
+  "size": 4880584,
+  "sha256": "ec556864dd21c9d8d9d00a4565ff71e356f5a45ccebc528a5e7ce2b4abb4e26c",
+  "notes": "build106：关于页微信二维码刷新缓存并保留邮箱；检查更新链路继续静默隐藏控制台窗口。",
   "released_at": "2026-12-31"
 }
