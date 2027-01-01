@@ -1,9 +1,9 @@
 {
-  "version": "1.8.50",
-  "build": 107,
-  "file": "https://github.com/xy684032106/MyTPV-Updates/releases/download/v1.8.50/MyTPV-1.8.50-build107-upgrade.zip",
-  "size": 4880745,
-  "sha256": "57d5192808039bdc0eec4babd40e2ea8c62dedd38d41ab20db640bb9ce6ebec0",
-  "notes": "build107：自更新回滚分支加固。备份失败、包结构不完整等中止路径现在会把旧版重新拉起，不再留下店里程序是关着的情况；启动瞬间抛异常也纳入回滚；三条回滚分支已做故障注入实测。",
-  "released_at": "2026-12-31"
+  "version": "1.8.52",
+  "build": 109,
+  "size": 4881308,
+  "released_at": "2027-01-01",
+  "file": "https://github.com/xy684032106/MyTPV-Updates/releases/download/v1.8.52/MyTPV-1.8.52-build109-upgrade.zip",
+  "sha256": "0a8d3778fb833dcf69a37fbcca4bcbce5d4d7161272b08851048e6a9577ef656",
+  "notes": "build109：营业日报收款明细拆成「实际现金 / 实际刷卡」两列（左现金、右刷卡），退货按退款方式分别冲减（退现金减现金列、退刷卡减刷卡列，负额显示红色「退现金/退刷卡」）；Bizum 计入刷卡列；合计刷卡含 Bizum，现金+刷卡恒等于营业额。"
 }
