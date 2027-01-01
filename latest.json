@@ -1,9 +1,9 @@
 {
-  "version": "1.8.52",
-  "build": 109,
-  "size": 4881308,
+  "version": "1.8.53",
+  "build": 110,
+  "size": 4799386,
   "released_at": "2027-01-01",
-  "file": "https://github.com/xy684032106/MyTPV-Updates/releases/download/v1.8.52/MyTPV-1.8.52-build109-upgrade.zip",
-  "sha256": "0a8d3778fb833dcf69a37fbcca4bcbce5d4d7161272b08851048e6a9577ef656",
-  "notes": "build109：营业日报收款明细拆成「实际现金 / 实际刷卡」两列（左现金、右刷卡），退货按退款方式分别冲减（退现金减现金列、退刷卡减刷卡列，负额显示红色「退现金/退刷卡」）；Bizum 计入刷卡列；合计刷卡含 Bizum，现金+刷卡恒等于营业额。"
+  "file": "https://github.com/xy684032106/MyTPV-Updates/releases/download/v1.8.53/MyTPV-1.8.53-build110-upgrade.zip",
+  "sha256": "42a5f68efd6c91f02c4378ef49eb457d7beeee52a95cc5bd1b932455fcc6e0e3",
+  "notes": "build110：① 启动欢迎屏可开关，默认停 1 秒自动弹登录窗；② 刷卡 / Bizum 回车一次直接结账，现金找零两拍不变；③ 挂单失败明确提示原因；④ 购物车焦点框跟着最新扫码行跳；⑤ 设置→数据库维护新增「局域网连接」（状态 + 开关，重启生效）；⑥ F6 价签默认 58mm、58 无模板自动换纸组、失败带纸型/模板/打印机诊断，本机共享路径打不了自动退回本机打印机；⑦ 进货单导入供应商可手动选（Fin 键 / 查找按钮），发票号可留空；⑧ 退货结账窗的结账快捷键与打印锁（F4）跟收款窗同一套。"
 }
